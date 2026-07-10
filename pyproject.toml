@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wquestions-mcp"
+version = "0.1.0"
+description = "Model any domain in 7 questions — a WQuestions MCP server."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Jose Abanto Marin" }]
+keywords = ["mcp", "llm", "knowledge-graph", "ontology", "wquestions", "ai"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Intended Audience :: Developers",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["mcp>=1.2"]
+
+[project.urls]
+Homepage = "https://github.com/joseabantomarin/wquestions-mcp"
+Repository = "https://github.com/joseabantomarin/wquestions-mcp"
+
+[project.scripts]
+wquestions-mcp = "wquestions_mcp.server:main"
+
+[tool.setuptools]
+packages = ["wquestions_mcp", "wq"]
