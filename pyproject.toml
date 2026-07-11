@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "wquestions-mcp"
-version = "0.1.0"
+version = "0.2.0"
 description = "Model any domain in 7 questions — a WQuestions MCP server."
 readme = "README.md"
 requires-python = ">=3.10"
